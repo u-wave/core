@@ -35,7 +35,7 @@
     "@twurple/auth": "^8.0.2",
     "ajv": "^8.0.5",
     "ajv-formats": "^3.0.1",
-    "avvio": "^9.0.0",
+    "avvio": "^10.0.0",
     "bcryptjs": "^3.0.1",
     "better-sqlite3": "^13.0.3",
     "body-parser": "^2.2.0",
