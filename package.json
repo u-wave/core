@@ -57,7 +57,7 @@
     "lodash": "^4.17.15",
     "minimist": "^1.2.5",
     "ms": "^2.1.2",
-    "nodemailer": "^10.4.0",
+    "nodemailer": "^11.2.1",
     "p-mutex": "^1.0.0",
     "passport": "^0.7.0",
     "passport-google-oauth20": "^2.0.0",
